@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e9f5ee;
+}
+
+.container {
+  max-width: 400px;
+  background: white;
+  padding: 20px;
+  margin: 40px auto;
+  border-radius: 10px;
+}
+
+h2, h3 {
+  text-align: center;
+  color: #2e7d32;
+}
+
+input, select, textarea, button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+button {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 10px;
+}
+
+.card {
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+  background: #ddd;
+}
+
+.green { background: #a5d6a7; }
+.yellow { background: #fff59d; }
+.red { background: #ef9a9a; }

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Select Area</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h3>Select Area</h3>
+
+  <label>District</label>
+  <select disabled>
+    <option>Malappuram</option>
+  </select>
+
+  <label>Local Body</label>
+  <select id="lsg" onchange="loadWards()">
+    <option value="">Select Panchayat / Municipality</option>
+  </select>
+
+  <label>Ward</label>
+  <select id="ward"></select>
+
+  <button onclick="start()">Start Collection</button>
+</div>
+
+<script src="js/wards.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -2,30 +2,63 @@
 <html>
 <head>
   <title>Select Area</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <div class="container">
   <h3>Select Area</h3>
-
-  <label>District</label>
-  <select disabled>
-    <option>Malappuram</option>
-  </select>
+  <h4>Malappuram</h4>
 
   <label>Local Body</label>
-  <select id="lsg" onchange="loadWards()">
+  <select id="lsg">
     <option value="">Select Panchayat / Municipality</option>
+
+    <!-- Municipalities -->
+    <option value="PONNANI_M">Ponnani Municipality</option>
+    <option value="MANJERI">Manjeri Municipality</option>
+    <option value="PERINTHALMANNA">Perinthalmanna Municipality</option>
+    <option value="TIRUR">Tirur Municipality</option>
+    <option value="NILAMBUR">Nilambur Municipality</option>
+    <option value="KOTTAKKAL">Kottakkal Municipality</option>
+    <option value="MALAPPURAM">Malappuram Municipality</option>
+    <option value="TANUR">Tanur Municipality</option>
+    <option value="PARAPPANANGADI">Parappanangadi Municipality</option>
+    <option value="VALANCHERY">Valanchery Municipality</option>
+
+    <!-- Panchayats -->
+    <option value="ANAKAYAM">Anakkayam Panchayat</option>
+    <option value="AREEKODE">Areekode Panchayat</option>
+    <option value="ATHAVANAD">Athavanad Panchayat</option>
+    <option value="CHANGARAMKULAM">Changaramkulam Panchayat</option>
+    <option value="CHERUKAVU">Cherukavu Panchayat</option>
+    <option value="EDAVANNA">Edavanna Panchayat</option>
+    <option value="EDARIKODE">Edarikode Panchayat</option>
+    <option value="IRIMBILIYAM">Irimbiliyam Panchayat</option>
+    <option value="KALPAKANCHERY">Kalpakanchery Panchayat</option>
+    <option value="KAVANOOR">Kavanoor Panchayat</option>
+    <option value="KIZHUPARAMBA">Kizhuparamba Panchayat</option>
+    <option value="KONDOTTY">Kondotty Panchayat</option>
+    <option value="KURUMBATHUR">Kurumbathur Panchayat</option>
+    <option value="MARANCHERY">Maranchery Panchayat</option>
+    <option value="MOORKKANAD">Moorkkanad Panchayat</option>
+    <option value="MUTHUVALLUR">Muthuvallur Panchayat</option>
+    <option value="NANNAMUKKU">Nannamukku Panchayat</option>
+    <option value="PERUMANNA">Perumanna Panchayat</option>
+    <option value="PULAMANTHOLE">Pulamanthole Panchayat</option>
+    <option value="THAVANUR">Thavanur Panchayat</option>
+    <option value="THRIKKALANGODE">Thrikkalangode Panchayat</option>
+    <option value="VENGARA">Vengara Panchayat</option>
+    <option value="WANDOOR">Wandoor Panchayat</option>
   </select>
 
   <label>Ward</label>
-  <select id="ward"></select>
+  <input type="number" id="ward" min="1" max="40" placeholder="Enter Ward Number">
 
-  <button onclick="start()">Start Collection</button>
+ <a href="collection.html" class="btn">Start Collection</a>
 </div>
 
-<script src="js/wards.js"></script>
 <script src="js/app.js"></script>
+
 </body>
 </html>

@@ -1,0 +1,10 @@
+{
+  "district": "Malappuram",
+  "lsg": "Ponnani Municipality",
+  "ward": "Ward 5",
+  "houses": [
+    { "houseNo": "101", "owner": "Abdul Rahman", "status": "Collected" },
+    { "houseNo": "102", "owner": "Ayesha", "status": "Not Available" },
+    { "houseNo": "103", "owner": "Basheer", "status": "Closed" }
+  ]
+}

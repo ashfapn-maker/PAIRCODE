@@ -1,0 +1,94 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #d7f0e3, #e9f5ee);
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Phone-style Container */
+.container {
+  width: 100%;
+  max-width: 380px; /* Phone width */
+  background: rgb(255, 255, 255);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+h2, h3 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+/* Form Elements */
+input, select, textarea, button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Button Styling */
+button {
+  background: #2e7d32;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #256628;
+  transform: translateY(-2px);
+}
+
+/* Cards Grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+/* Individual Card */
+.card {
+  padding: 15px;
+  text-align: center;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Card Colors */
+.grey { background: #788078; }
+.green { background: #a5d6a7; }
+.yellow { background: #fff59d; }
+.red { background: #ef9a9a; }
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #007bff;
+  margin-top: 5px;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.btn:hover {
+  background: #09bb06;
+}

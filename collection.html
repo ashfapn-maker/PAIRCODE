@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Waste Collection Table</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #eef7f0;
+    padding: 20px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+  }
+  th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+  }
+  th {
+    background-color: #2e7d32;
+    color: white;
+  }
+  input, select {
+    width: 95%;
+    padding: 6px;
+  }
+  button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+</style>
+</head>
+
+<body>
+
+<h2>Haritha Karma Sena – Collection Register</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>House No</th>
+      <th>House Owner</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+     <td>11</td>
+      <td>Kadher</td> 
+      <td>
+        
+        <select>
+          <option value="">Select</option>
+          <option>Collected</option>
+          <option>Not Available</option>
+          <option>Closed</option>
+          <option>Refused</option>
+        </select>
+      </td>        
+    </tr>
+  </thead>
+
+  <tbody id="tableBody">
+    <tr>
+      <td>12</td>
+      <td>Ashraff</td> 
+      <td>
+        
+        <select>
+          <option value="">Select</option>
+          <option>Collected</option>
+          <option>Not Available</option>
+          <option>Closed</option>
+          <option>Refused</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Seenath</td> 
+      <td>
+        
+        <select>
+          <option value="">Select</option>
+          <option>Collected</option>
+          <option>Not Available</option>
+          <option>Closed</option>
+          <option>Refused</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>NIHA</td> 
+      <td>
+        
+        <select>
+          <option value="">Select</option>
+          <option>Collected</option>
+          <option>Not Available</option>
+          <option>Closed</option>
+          <option>Refused</option>
+        </select>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<button onclick="addRow()">+ Add House</button>
+
+<script src="collection.js">
+function addRow() {
+  const tbody = document.getElementById("tableBody");
+  const row = tbody.rows[0].cloneNode(true);
+  row.querySelectorAll("input").forEach(input => input.value = "");
+  row.querySelector("select").selectedIndex = 0;
+  tbody.appendChild(row);
+}
+</script>
+
+</body>
+</html>
+
